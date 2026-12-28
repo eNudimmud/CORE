@@ -1,21 +1,7 @@
 # CORE
 
-Dispositif porteur de persona, indépendant de son corps et de son moteur de raisonnement. Le corps exécute, le Core identifie.
+Le corps exécute, le Core identifie. Persona portable, raisonnement externe, sécurité fail-closed.
 
-## Contrats fondateurs
+Licence : Apache-2.0 (voir LICENSE).
 
-- Réflexe local < 20 ms ; comportement local < 100 ms ; agentique > 500 ms, jamais critique.
-- États : `sealed`, `degraded`, `nominative`. Démarrage scellé, refus par défaut.
-- Aucun asservissement dans la tête ; aucun corps actif sans manifeste validé.
-- Identité et mémoire profonde portables, chiffrées ; secrets hors dépôt.
-- Arrêt physique et watchdog indépendants du réseau.
-
-## Documentation normative prévue
-
-[Concept](docs/concept.md) · [Cycle de persona](docs/persona-lifecycle.md) · [Dock](docs/docking-protocol.md) · [Capacités](docs/capability-manifest.md) · [Sécurité](docs/security-model.md) · [Latence](docs/latency-bands.md) · [Menaces](docs/threat-model.md) · [Questions ouvertes](docs/open-questions.md) · [Glossaire](docs/glossary.md).
-
-## Statut
-
-Initialisation spec-first. Les liens peuvent rester indisponibles tant que les documents ne sont pas livrés. Aucun firmware opérationnel ni garantie de sûreté physique à ce stade.
-
-Licence : décision du propriétaire en attente ; aucune licence de redistribution accordée par ce dépôt.
+Documentation normative : [concept](docs/concept.md), [cycle](docs/persona-lifecycle.md), [dock](docs/docking-protocol.md), [capacités](docs/capability-manifest.md), [sécurité](docs/security-model.md), [latence](docs/latency-bands.md), [menaces](docs/threat-model.md), [TODO](docs/open-questions.md), [glossaire](docs/glossary.md). Les ADR motivent les décisions ; les specs définissent les formats. Aucun prototype ne constitue une certification de sûreté.

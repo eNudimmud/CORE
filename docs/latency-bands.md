@@ -1,0 +1,3 @@
+# Latence
+
+R1 réflexe : événement local jusqu'à décision/action sûre <20 ms. R2 comportement : événement local jusqu'à décision locale <100 ms. R3 agentique : >500 ms, asynchrone, jamais critique ; aucune dépendance réseau/LLM dans R1/R2. Une réponse agentique précoce est mise en attente jusqu'au franchissement de la frontière, sans bloquer les autres tâches. Mesurer horloge monotone, sous charge, y compris perte réseau ; toute violation rapide déclenche état sûr. Les tests simulés vérifient les frontières strictes, pas le WCET matériel. TODO : budget par cible, instrumentation et qualification temps réel.

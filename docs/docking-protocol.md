@@ -1,0 +1,3 @@
+# Dock
+
+Découverte passive -> échange de nonces -> authentification mutuelle -> validation manifeste -> intersection capacités/politique -> lease de session -> activation explicite. Aucun mouvement pendant la négociation. Corps inconnu : degraded, télémétrie non sensible seulement ; manifeste absent ou invalide : sealed. Messages liés à session, compteur monotone, expiration et authentification ; rejeu et version incompatible refusés. Déconnexion ou timeout : corps en état sûr local, lease révoqué. Handover sans transfert implicite de droits. TODO : transport physique, encodage canonique, PKI, délais de heartbeat et état sûr propre au corps. Aucun connecteur électrique défini.
