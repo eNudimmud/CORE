@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "kind": {
+      "enum": [
+        "discover",
+        "challenge",
+        "authenticate",
+        "manifest",
+        "negotiate",
+        "activate",
+        "heartbeat",
+        "revoke"
+      ]
+    },
+    "state": {
+      "enum": [
+        "sealed",
+        "degraded",
+        "nominative"
+      ]
+    },
+    "expires_at": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "payload": {
+      "type": "object"
+    },
+    "authenticator": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "version",
+    "session_id",
+    "sequence",
+    "kind",
+    "state",
+    "expires_at",
+    "payload",
+    "authenticator"
+  ]
+}
