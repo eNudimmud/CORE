@@ -1,0 +1,19 @@
+name: contracts
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: python -m compileall -q core_agent docking security voice sim ci
+      - run: python -m unittest discover -s ci
+      - run: |
+          cc -std=c99 -Wall -Wextra -Werror firmware/head/main.c firmware/head/reflex/reflex.c -o /tmp/head
+          cc -std=c99 -Wall -Wextra -Werror firmware/body-reference/main.c firmware/body-reference/reflex/reflex.c -o /tmp/body
+          /tmp/head
+          /tmp/body
