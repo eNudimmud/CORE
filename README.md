@@ -1,15 +1,6 @@
 <div align="center">
 
-<pre>
-       ╭───────────────╮
-       │   ◉       ◉   │
-       │       ─       │
-       ╰───────┬───────╯
-            ═══╪═══
-               │
-</pre>
-
-# C O R E
+<img src="assets/core-wordmark.svg" alt="CORE" width="720" />
 
 **Une identité. Plusieurs corps.**
 
