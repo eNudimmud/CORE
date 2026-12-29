@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" role="img" aria-label="CORE">
+<defs><pattern id="scan" width="4" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#080a12" stroke-width="2" opacity=".55"/></pattern><g id="word" fill-rule="evenodd" transform="translate(85 42) skewX(-12)">
+<path d="M20 0H126V25H36L25 36V104L36 115H126V140H20L0 120V20Z"/>
+<path d="M160 0H250L270 20V120L250 140H160L140 120V20ZM176 25L165 36V104L176 115H234L245 104V36L234 25Z"/>
+<path d="M284 0H394L414 20V65L394 85H376L418 140H385L343 85H309V140H284ZM309 25V60H383L389 54V31L383 25Z"/>
+<path d="M432 0H558V25H457V56H542V81H457V115H558V140H432Z"/>
+</g></defs>
+<rect width="720" height="224" rx="8" fill="#080a12"/>
+<use href="#word" transform="translate(5 3)" fill="#00e5ff"/>
+<use href="#word" transform="translate(-5 -3)" fill="#ff286d"/>
+<use href="#word" fill="#e6e8ef"/>
+<rect width="720" height="224" fill="url(#scan)"/>
+<path d="M38 86H683M25 138H695" stroke="#080a12" stroke-width="5"/>
+<path d="M84 87H210M410 139H620" stroke="#00e5ff" stroke-width="2"/>
+<path d="M230 85H310M540 137H670" stroke="#ff286d" stroke-width="2"/>
+</svg>
