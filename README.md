@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/core-glitch-monochrome.svg" alt="CORE" width="480" />
+<img src="assets/core-glitch-reference.svg" alt="CORE" width="480" />
 
 **Une identité. Plusieurs corps.**
 
