@@ -75,6 +75,18 @@ Les drives — énergie, humeur, fatigue, curiosité et intégrité — modulent
 
 La voix suit la même philosophie : premier son embarqué, fonctionnement hors ligne, puis amélioration facultative par un service cloud de type Dessa.
 
+### Hermes : liberté de calcul
+
+Hermes de Nous Research est le moteur agentique de référence choisi pour CORE : accès aux modèles cloud ou locaux, orchestration auto-hébergeable et outils MCP. Le choix du fournisseur ne doit pas déterminer la propriété de la persona. Le cloud est facultatif ; le mode local dépend des ressources disponibles et ne garantit pas toutes les fonctions hors ligne. Les réflexes et autorisations restent locaux dans tous les modes.
+
+### Recherche et inspirations
+
+- [Rabbit R1 / OS3 — étude initiale](docs/research/rabbit.md) et [analyse approfondie](docs/research/rabbit-r1-deep-dive.md) : interaction physique, personnalisation, énergie et cycle de vie.
+- [Nous Research](https://nousresearch.com/) : intelligence agentique et liberté de calcul.
+- [Unitree](https://www.unitree.com/) : incarnation robotique, référence externe sans partenariat établi.
+
+Le matériel évolue. Les modèles évoluent. Les corps évoluent. La persona demeure.
+
 ## Sécurité
 
 | État | Accès |
