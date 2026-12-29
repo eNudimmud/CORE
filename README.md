@@ -82,6 +82,7 @@ Hermes de Nous Research est le moteur agentique de référence choisi pour CORE 
 ### Recherche et inspirations
 
 - [Rabbit R1 / OS3 — étude initiale](docs/research/rabbit.md) et [analyse approfondie](docs/research/rabbit-r1-deep-dive.md) : interaction physique, personnalisation, énergie et cycle de vie.
+- [Puck / Grok Pod — étude comparative](docs/research/puck-grok-pod.md) : terminal vocal ESP32, relais Hermes, personnalisation et limites de portabilité.
 - [Nous Research](https://nousresearch.com/) : intelligence agentique et liberté de calcul.
 - [Unitree](https://www.unitree.com/) : incarnation robotique, référence externe sans partenariat établi.
 
