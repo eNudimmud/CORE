@@ -26,3 +26,27 @@ Incident de clés API 2024, rotation et absence d'exposition client selon Rabbit
 https://www.wired.com/review/rabbit-r1 ; https://www.androidauthority.com/rabbit-r1-review-3440725/ : critiques historiques sur fiabilité, autonomie et utilité. Ne pas les extrapoler sans essais à Rebirth.
 ## Conclusion
 Benchmark UX et produit, pas modèle de dockage robotique. Seuils à arbitrer via ADR existants. Aucun changement normatif ou de code.
+
+## Synthèse stratégique validée par le porteur du projet
+
+Rabbit est une référence d'interaction et de design industriel ; Nous Research/Hermes une référence d'intelligence agentique ; Unitree une référence d'incarnation robotique. Aucun partenariat n'est établi. CORE n'a pas vocation à reproduire le R1 mais à porter une identité indépendante des modèles et des corps. Hermes est retenu précisément pour le choix cloud/local. La cible distingue trois modes : local auto-hébergé, cloud explicitement autorisé, hybride avec routage contrôlé. Aucun mode ne modifie les permissions physiques. Pas de fallback cloud silencieux. Le mode dégradé sans moteur conserve uniquement les fonctions locales autorisées.
+
+### Comparaison cible
+| Axe | Rabbit | CORE |
+|---|---|---|
+| Interaction et avatar | Terminal personnel | Persona portable |
+| Applications générées | Studio | Skills Hermes et studio candidat avec sandbox |
+| Calcul | Orchestration distante, modèles externes possibles | Orchestration auto-hébergeable, modèles locaux/cloud |
+| Corps | Terminal fixe | Dock universel et capacités négociées |
+| Économie | Service commercial | Matériel durable et services facultatifs, hypothèse à étudier |
+| Sécurité | Produit agentique | Autorité physique locale, fail-closed |
+
+### Priorités de recherche
+1. Mesurer latence et énergie du terminal.
+2. Comparer plateformes embarquées et réparabilité.
+3. Prototyper le pont Hermes local/cloud avec consentement explicite et test de coupure WAN.
+4. Étudier CORE Studio : création de skills, simulation, permissions, signature et rollback.
+5. Tester export/restauration de persona et changement de corps sans transfert implicite de droits.
+6. Évaluer coûts matériels, calcul, maintenance et services sur plusieurs années.
+
+Les performances et caractéristiques Rabbit rapportées restent à vérifier sur appareil et sources primaires ; aucune validation expérimentale ni sélection matérielle définitive. CORE Studio et le modèle économique restent des pistes, non des engagements de livraison.
